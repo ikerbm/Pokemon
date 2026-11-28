@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Chesnaught
-## ID: 652
+## Brionne
+## ID: 729
 ### Tipos
-- Grass
-- Fighting
+- Water
 ### Stats
-- Hp: 88
-- Attack: 107
-- Defense: 122
-- Special-attack: 74
-- Special-defense: 75
-- Speed: 64
+- Hp: 60
+- Attack: 69
+- Defense: 69
+- Special-attack: 91
+- Special-defense: 81
+- Speed: 50
