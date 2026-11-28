@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Brionne
-## ID: 729
+## Honchkrow
+## ID: 430
 ### Tipos
-- Water
+- Dark
+- Flying
 ### Stats
-- Hp: 60
-- Attack: 69
-- Defense: 69
-- Special-attack: 91
-- Special-defense: 81
-- Speed: 50
+- Hp: 100
+- Attack: 125
+- Defense: 52
+- Special-attack: 105
+- Special-defense: 52
+- Speed: 71
