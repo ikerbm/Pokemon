@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Honchkrow
-## ID: 430
+## Lucario
+## ID: 448
 ### Tipos
-- Dark
-- Flying
+- Fighting
+- Steel
 ### Stats
-- Hp: 100
-- Attack: 125
-- Defense: 52
-- Special-attack: 105
-- Special-defense: 52
-- Speed: 71
+- Hp: 70
+- Attack: 110
+- Defense: 70
+- Special-attack: 115
+- Special-defense: 70
+- Speed: 90
