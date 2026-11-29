@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Lucario
-## ID: 448
+## Tornadus-incarnate
+## ID: 641
 ### Tipos
-- Fighting
-- Steel
+- Flying
 ### Stats
-- Hp: 70
-- Attack: 110
+- Hp: 79
+- Attack: 115
 - Defense: 70
-- Special-attack: 115
-- Special-defense: 70
-- Speed: 90
+- Special-attack: 125
+- Special-defense: 80
+- Speed: 111
