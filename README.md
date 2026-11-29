@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Tornadus-incarnate
-## ID: 641
+## Snivy
+## ID: 495
 ### Tipos
-- Flying
+- Grass
 ### Stats
-- Hp: 79
-- Attack: 115
-- Defense: 70
-- Special-attack: 125
-- Special-defense: 80
-- Speed: 111
+- Hp: 45
+- Attack: 45
+- Defense: 55
+- Special-attack: 45
+- Special-defense: 55
+- Speed: 63
