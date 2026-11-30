@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Basculin-red-striped
-## ID: 550
+## Houndstone
+## ID: 972
 ### Tipos
-- Water
+- Ghost
 ### Stats
-- Hp: 70
-- Attack: 92
-- Defense: 65
-- Special-attack: 80
-- Special-defense: 55
-- Speed: 98
+- Hp: 72
+- Attack: 101
+- Defense: 100
+- Special-attack: 50
+- Special-defense: 97
+- Speed: 68
