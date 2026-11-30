@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Snivy
-## ID: 495
+## Basculin-red-striped
+## ID: 550
 ### Tipos
-- Grass
+- Water
 ### Stats
-- Hp: 45
-- Attack: 45
-- Defense: 55
-- Special-attack: 45
+- Hp: 70
+- Attack: 92
+- Defense: 65
+- Special-attack: 80
 - Special-defense: 55
-- Speed: 63
+- Speed: 98
