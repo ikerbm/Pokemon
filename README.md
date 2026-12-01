@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Unfezant
-## ID: 521
+## Yamper
+## ID: 835
 ### Tipos
-- Normal
-- Flying
+- Electric
 ### Stats
-- Hp: 80
-- Attack: 115
-- Defense: 80
-- Special-attack: 65
-- Special-defense: 55
-- Speed: 93
+- Hp: 59
+- Attack: 45
+- Defense: 50
+- Special-attack: 40
+- Special-defense: 50
+- Speed: 26
