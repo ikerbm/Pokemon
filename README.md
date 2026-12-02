@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Yamper
-## ID: 835
+## Capsakid
+## ID: 951
 ### Tipos
-- Electric
+- Grass
 ### Stats
-- Hp: 59
-- Attack: 45
-- Defense: 50
-- Special-attack: 40
-- Special-defense: 50
-- Speed: 26
+- Hp: 50
+- Attack: 62
+- Defense: 40
+- Special-attack: 62
+- Special-defense: 40
+- Speed: 50
