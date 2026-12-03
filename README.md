@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Capsakid
-## ID: 951
+## Seaking
+## ID: 119
 ### Tipos
-- Grass
+- Water
 ### Stats
-- Hp: 50
-- Attack: 62
-- Defense: 40
-- Special-attack: 62
-- Special-defense: 40
-- Speed: 50
+- Hp: 80
+- Attack: 92
+- Defense: 65
+- Special-attack: 65
+- Special-defense: 80
+- Speed: 68
