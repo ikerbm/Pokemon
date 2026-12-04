@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Seaking
-## ID: 119
+## Gulpin
+## ID: 316
 ### Tipos
-- Water
+- Poison
 ### Stats
-- Hp: 80
-- Attack: 92
-- Defense: 65
-- Special-attack: 65
-- Special-defense: 80
-- Speed: 68
+- Hp: 70
+- Attack: 43
+- Defense: 53
+- Special-attack: 43
+- Special-defense: 53
+- Speed: 40
