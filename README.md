@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Wugtrio
-## ID: 961
+## Rabsca
+## ID: 954
 ### Tipos
-- Water
+- Bug
+- Psychic
 ### Stats
-- Hp: 35
-- Attack: 100
-- Defense: 50
-- Special-attack: 50
-- Special-defense: 70
-- Speed: 120
+- Hp: 75
+- Attack: 50
+- Defense: 85
+- Special-attack: 115
+- Special-defense: 100
+- Speed: 45
