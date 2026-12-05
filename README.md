@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Sawk
-## ID: 539
+## Wugtrio
+## ID: 961
 ### Tipos
-- Fighting
+- Water
 ### Stats
-- Hp: 75
-- Attack: 125
-- Defense: 75
-- Special-attack: 30
-- Special-defense: 75
-- Speed: 85
+- Hp: 35
+- Attack: 100
+- Defense: 50
+- Special-attack: 50
+- Special-defense: 70
+- Speed: 120
