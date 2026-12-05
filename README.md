@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Nidoran-m
-## ID: 32
+## Sawk
+## ID: 539
 ### Tipos
-- Poison
+- Fighting
 ### Stats
-- Hp: 46
-- Attack: 57
-- Defense: 40
-- Special-attack: 40
-- Special-defense: 40
-- Speed: 50
+- Hp: 75
+- Attack: 125
+- Defense: 75
+- Special-attack: 30
+- Special-defense: 75
+- Speed: 85
