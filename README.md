@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Genesect
-## ID: 649
+## Nidoran-m
+## ID: 32
 ### Tipos
-- Bug
-- Steel
+- Poison
 ### Stats
-- Hp: 71
-- Attack: 120
-- Defense: 95
-- Special-attack: 120
-- Special-defense: 95
-- Speed: 99
+- Hp: 46
+- Attack: 57
+- Defense: 40
+- Special-attack: 40
+- Special-defense: 40
+- Speed: 50
