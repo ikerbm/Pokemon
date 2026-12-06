@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Rabsca
-## ID: 954
+## Avalugg
+## ID: 713
 ### Tipos
-- Bug
-- Psychic
+- Ice
 ### Stats
-- Hp: 75
-- Attack: 50
-- Defense: 85
-- Special-attack: 115
-- Special-defense: 100
-- Speed: 45
+- Hp: 95
+- Attack: 117
+- Defense: 184
+- Special-attack: 44
+- Special-defense: 46
+- Speed: 28
