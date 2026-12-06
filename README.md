@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Avalugg
-## ID: 713
+## Regieleki
+## ID: 894
 ### Tipos
-- Ice
+- Electric
 ### Stats
-- Hp: 95
-- Attack: 117
-- Defense: 184
-- Special-attack: 44
-- Special-defense: 46
-- Speed: 28
+- Hp: 80
+- Attack: 100
+- Defense: 50
+- Special-attack: 100
+- Special-defense: 50
+- Speed: 200
