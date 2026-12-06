@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Regieleki
-## ID: 894
+## Goomy
+## ID: 704
 ### Tipos
-- Electric
+- Dragon
 ### Stats
-- Hp: 80
-- Attack: 100
-- Defense: 50
-- Special-attack: 100
-- Special-defense: 50
-- Speed: 200
+- Hp: 45
+- Attack: 50
+- Defense: 35
+- Special-attack: 55
+- Special-defense: 75
+- Speed: 40
