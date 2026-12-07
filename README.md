@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Armarouge
-## ID: 936
+## Meloetta-aria
+## ID: 648
 ### Tipos
-- Fire
+- Normal
 - Psychic
 ### Stats
-- Hp: 85
-- Attack: 60
-- Defense: 100
-- Special-attack: 125
-- Special-defense: 80
-- Speed: 75
+- Hp: 100
+- Attack: 77
+- Defense: 77
+- Special-attack: 128
+- Special-defense: 128
+- Speed: 90
