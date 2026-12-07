@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Goomy
-## ID: 704
+## Armarouge
+## ID: 936
 ### Tipos
-- Dragon
+- Fire
+- Psychic
 ### Stats
-- Hp: 45
-- Attack: 50
-- Defense: 35
-- Special-attack: 55
-- Special-defense: 75
-- Speed: 40
+- Hp: 85
+- Attack: 60
+- Defense: 100
+- Special-attack: 125
+- Special-defense: 80
+- Speed: 75
