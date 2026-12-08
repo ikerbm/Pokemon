@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Meloetta-aria
-## ID: 648
+## Lapras
+## ID: 131
 ### Tipos
-- Normal
-- Psychic
+- Water
+- Ice
 ### Stats
-- Hp: 100
-- Attack: 77
-- Defense: 77
-- Special-attack: 128
-- Special-defense: 128
-- Speed: 90
+- Hp: 130
+- Attack: 85
+- Defense: 80
+- Special-attack: 85
+- Special-defense: 95
+- Speed: 60
