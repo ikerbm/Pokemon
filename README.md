@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Slugma
-## ID: 218
+## Dugtrio
+## ID: 51
 ### Tipos
-- Fire
+- Ground
 ### Stats
-- Hp: 40
-- Attack: 40
-- Defense: 40
-- Special-attack: 70
-- Special-defense: 40
-- Speed: 20
+- Hp: 35
+- Attack: 100
+- Defense: 50
+- Special-attack: 50
+- Special-defense: 70
+- Speed: 120
