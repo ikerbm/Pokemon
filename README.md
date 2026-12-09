@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Lampent
-## ID: 608
+## Slugma
+## ID: 218
 ### Tipos
-- Ghost
 - Fire
 ### Stats
-- Hp: 60
+- Hp: 40
 - Attack: 40
-- Defense: 60
-- Special-attack: 95
-- Special-defense: 60
-- Speed: 55
+- Defense: 40
+- Special-attack: 70
+- Special-defense: 40
+- Speed: 20
