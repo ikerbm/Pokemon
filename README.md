@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Dugtrio
-## ID: 51
+## Tatsugiri-curly
+## ID: 978
 ### Tipos
-- Ground
+- Dragon
+- Water
 ### Stats
-- Hp: 35
-- Attack: 100
-- Defense: 50
-- Special-attack: 50
-- Special-defense: 70
-- Speed: 120
+- Hp: 68
+- Attack: 50
+- Defense: 60
+- Special-attack: 120
+- Special-defense: 95
+- Speed: 82
