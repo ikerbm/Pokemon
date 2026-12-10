@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Tatsugiri-curly
-## ID: 978
+## Slakoth
+## ID: 287
 ### Tipos
-- Dragon
-- Water
+- Normal
 ### Stats
-- Hp: 68
-- Attack: 50
+- Hp: 60
+- Attack: 60
 - Defense: 60
-- Special-attack: 120
-- Special-defense: 95
-- Speed: 82
+- Special-attack: 35
+- Special-defense: 35
+- Speed: 30
