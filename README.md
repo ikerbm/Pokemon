@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Slakoth
-## ID: 287
+## Tauros
+## ID: 128
 ### Tipos
 - Normal
 ### Stats
-- Hp: 60
-- Attack: 60
-- Defense: 60
-- Special-attack: 35
-- Special-defense: 35
-- Speed: 30
+- Hp: 75
+- Attack: 100
+- Defense: 95
+- Special-attack: 40
+- Special-defense: 70
+- Speed: 110
