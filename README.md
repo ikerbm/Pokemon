@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Tauros
-## ID: 128
+## Tyranitar
+## ID: 248
 ### Tipos
-- Normal
+- Rock
+- Dark
 ### Stats
-- Hp: 75
-- Attack: 100
-- Defense: 95
-- Special-attack: 40
-- Special-defense: 70
-- Speed: 110
+- Hp: 100
+- Attack: 134
+- Defense: 110
+- Special-attack: 95
+- Special-defense: 100
+- Speed: 61
