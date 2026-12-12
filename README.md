@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Tyranitar
-## ID: 248
+## Fraxure
+## ID: 611
 ### Tipos
-- Rock
-- Dark
+- Dragon
 ### Stats
-- Hp: 100
-- Attack: 134
-- Defense: 110
-- Special-attack: 95
-- Special-defense: 100
-- Speed: 61
+- Hp: 66
+- Attack: 117
+- Defense: 70
+- Special-attack: 40
+- Special-defense: 50
+- Speed: 67
