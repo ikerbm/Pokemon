@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Fraxure
-## ID: 611
+## Nidoqueen
+## ID: 31
 ### Tipos
-- Dragon
+- Poison
+- Ground
 ### Stats
-- Hp: 66
-- Attack: 117
-- Defense: 70
-- Special-attack: 40
-- Special-defense: 50
-- Speed: 67
+- Hp: 90
+- Attack: 92
+- Defense: 87
+- Special-attack: 75
+- Special-defense: 85
+- Speed: 76
