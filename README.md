@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Dustox
-## ID: 269
+## Mesprit
+## ID: 481
 ### Tipos
-- Bug
-- Poison
+- Psychic
 ### Stats
-- Hp: 60
-- Attack: 50
-- Defense: 70
-- Special-attack: 50
-- Special-defense: 90
-- Speed: 65
+- Hp: 80
+- Attack: 105
+- Defense: 105
+- Special-attack: 105
+- Special-defense: 105
+- Speed: 80
