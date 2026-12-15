@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Mesprit
-## ID: 481
+## Skeledirge
+## ID: 911
 ### Tipos
-- Psychic
+- Fire
+- Ghost
 ### Stats
-- Hp: 80
-- Attack: 105
-- Defense: 105
-- Special-attack: 105
-- Special-defense: 105
-- Speed: 80
+- Hp: 104
+- Attack: 75
+- Defense: 100
+- Special-attack: 110
+- Special-defense: 75
+- Speed: 66
