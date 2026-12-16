@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Dipplin
-## ID: 1011
+## Kakuna
+## ID: 14
 ### Tipos
-- Grass
-- Dragon
+- Bug
+- Poison
 ### Stats
-- Hp: 80
-- Attack: 80
-- Defense: 110
-- Special-attack: 95
-- Special-defense: 80
-- Speed: 40
+- Hp: 45
+- Attack: 25
+- Defense: 50
+- Special-attack: 25
+- Special-defense: 25
+- Speed: 35
