@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Kakuna
-## ID: 14
+## Koraidon
+## ID: 1007
 ### Tipos
-- Bug
-- Poison
+- Fighting
+- Dragon
 ### Stats
-- Hp: 45
-- Attack: 25
-- Defense: 50
-- Special-attack: 25
-- Special-defense: 25
-- Speed: 35
+- Hp: 100
+- Attack: 135
+- Defense: 115
+- Special-attack: 85
+- Special-defense: 100
+- Speed: 135
