@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Dusknoir
-## ID: 477
+## Lanturn
+## ID: 171
 ### Tipos
-- Ghost
+- Water
+- Electric
 ### Stats
-- Hp: 45
-- Attack: 100
-- Defense: 135
-- Special-attack: 65
-- Special-defense: 135
-- Speed: 45
+- Hp: 125
+- Attack: 58
+- Defense: 58
+- Special-attack: 76
+- Special-defense: 76
+- Speed: 67
