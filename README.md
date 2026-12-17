@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Palafin-zero
-## ID: 964
+## Nosepass
+## ID: 299
 ### Tipos
-- Water
+- Rock
 ### Stats
-- Hp: 100
-- Attack: 70
-- Defense: 72
-- Special-attack: 53
-- Special-defense: 62
-- Speed: 100
+- Hp: 30
+- Attack: 45
+- Defense: 135
+- Special-attack: 45
+- Special-defense: 90
+- Speed: 30
