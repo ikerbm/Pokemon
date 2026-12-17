@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Excadrill
-## ID: 530
+## Dusknoir
+## ID: 477
 ### Tipos
-- Ground
-- Steel
+- Ghost
 ### Stats
-- Hp: 110
-- Attack: 135
-- Defense: 60
-- Special-attack: 50
-- Special-defense: 65
-- Speed: 88
+- Hp: 45
+- Attack: 100
+- Defense: 135
+- Special-attack: 65
+- Special-defense: 135
+- Speed: 45
