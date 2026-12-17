@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Koraidon
-## ID: 1007
+## Excadrill
+## ID: 530
 ### Tipos
-- Fighting
-- Dragon
+- Ground
+- Steel
 ### Stats
-- Hp: 100
+- Hp: 110
 - Attack: 135
-- Defense: 115
-- Special-attack: 85
-- Special-defense: 100
-- Speed: 135
+- Defense: 60
+- Special-attack: 50
+- Special-defense: 65
+- Speed: 88
