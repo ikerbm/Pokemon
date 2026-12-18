@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Yanmega
-## ID: 469
+## Leavanny
+## ID: 542
 ### Tipos
 - Bug
-- Flying
+- Grass
 ### Stats
-- Hp: 86
-- Attack: 76
-- Defense: 86
-- Special-attack: 116
-- Special-defense: 56
-- Speed: 95
+- Hp: 75
+- Attack: 103
+- Defense: 80
+- Special-attack: 70
+- Special-defense: 80
+- Speed: 92
