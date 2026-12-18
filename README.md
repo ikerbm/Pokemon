@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Leavanny
-## ID: 542
+## Dratini
+## ID: 147
 ### Tipos
-- Bug
-- Grass
+- Dragon
 ### Stats
-- Hp: 75
-- Attack: 103
-- Defense: 80
-- Special-attack: 70
-- Special-defense: 80
-- Speed: 92
+- Hp: 41
+- Attack: 64
+- Defense: 45
+- Special-attack: 50
+- Special-defense: 50
+- Speed: 50
