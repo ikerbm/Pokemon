@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Frillish-male
-## ID: 592
+## Darumaka
+## ID: 554
 ### Tipos
-- Water
-- Ghost
+- Fire
 ### Stats
-- Hp: 55
-- Attack: 40
-- Defense: 50
-- Special-attack: 65
-- Special-defense: 85
-- Speed: 40
+- Hp: 70
+- Attack: 90
+- Defense: 45
+- Special-attack: 15
+- Special-defense: 45
+- Speed: 50
