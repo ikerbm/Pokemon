@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Nosepass
-## ID: 299
+## Frillish-male
+## ID: 592
 ### Tipos
-- Rock
+- Water
+- Ghost
 ### Stats
-- Hp: 30
-- Attack: 45
-- Defense: 135
-- Special-attack: 45
-- Special-defense: 90
-- Speed: 30
+- Hp: 55
+- Attack: 40
+- Defense: 50
+- Special-attack: 65
+- Special-defense: 85
+- Speed: 40
