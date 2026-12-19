@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Furfrou
-## ID: 676
+## Morgrem
+## ID: 860
 ### Tipos
-- Normal
+- Dark
+- Fairy
 ### Stats
-- Hp: 75
-- Attack: 80
-- Defense: 60
-- Special-attack: 65
-- Special-defense: 90
-- Speed: 102
+- Hp: 65
+- Attack: 60
+- Defense: 45
+- Special-attack: 75
+- Special-defense: 55
+- Speed: 70
