@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Cloyster
-## ID: 91
+## Phantump
+## ID: 708
 ### Tipos
-- Water
-- Ice
+- Ghost
+- Grass
 ### Stats
-- Hp: 50
-- Attack: 95
-- Defense: 180
-- Special-attack: 85
-- Special-defense: 45
-- Speed: 70
+- Hp: 43
+- Attack: 70
+- Defense: 48
+- Special-attack: 50
+- Special-defense: 60
+- Speed: 38
