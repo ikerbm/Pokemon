@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Morgrem
-## ID: 860
+## Sharpedo
+## ID: 319
 ### Tipos
+- Water
 - Dark
-- Fairy
 ### Stats
-- Hp: 65
-- Attack: 60
-- Defense: 45
-- Special-attack: 75
-- Special-defense: 55
-- Speed: 70
+- Hp: 70
+- Attack: 120
+- Defense: 40
+- Special-attack: 95
+- Special-defense: 40
+- Speed: 95
