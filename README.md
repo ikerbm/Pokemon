@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Dratini
-## ID: 147
+## Furfrou
+## ID: 676
 ### Tipos
-- Dragon
+- Normal
 ### Stats
-- Hp: 41
-- Attack: 64
-- Defense: 45
-- Special-attack: 50
-- Special-defense: 50
-- Speed: 50
+- Hp: 75
+- Attack: 80
+- Defense: 60
+- Special-attack: 65
+- Special-defense: 90
+- Speed: 102
