@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Phantump
-## ID: 708
+## Breloom
+## ID: 286
 ### Tipos
-- Ghost
 - Grass
+- Fighting
 ### Stats
-- Hp: 43
-- Attack: 70
-- Defense: 48
-- Special-attack: 50
+- Hp: 60
+- Attack: 130
+- Defense: 80
+- Special-attack: 60
 - Special-defense: 60
-- Speed: 38
+- Speed: 70
