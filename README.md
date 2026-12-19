@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Sharpedo
-## ID: 319
+## Cloyster
+## ID: 91
 ### Tipos
 - Water
-- Dark
+- Ice
 ### Stats
-- Hp: 70
-- Attack: 120
-- Defense: 40
-- Special-attack: 95
-- Special-defense: 40
-- Speed: 95
+- Hp: 50
+- Attack: 95
+- Defense: 180
+- Special-attack: 85
+- Special-defense: 45
+- Speed: 70
