@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Lumineon
-## ID: 457
+## Ponyta
+## ID: 77
 ### Tipos
-- Water
+- Fire
 ### Stats
-- Hp: 69
-- Attack: 69
-- Defense: 76
-- Special-attack: 69
-- Special-defense: 86
-- Speed: 91
+- Hp: 50
+- Attack: 85
+- Defense: 55
+- Special-attack: 65
+- Special-defense: 65
+- Speed: 90
