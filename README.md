@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Ponyta
-## ID: 77
+## Koraidon
+## ID: 1007
 ### Tipos
-- Fire
+- Fighting
+- Dragon
 ### Stats
-- Hp: 50
-- Attack: 85
-- Defense: 55
-- Special-attack: 65
-- Special-defense: 65
-- Speed: 90
+- Hp: 100
+- Attack: 135
+- Defense: 115
+- Special-attack: 85
+- Special-defense: 100
+- Speed: 135
