@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Sunflora
-## ID: 192
+## Lumineon
+## ID: 457
 ### Tipos
-- Grass
+- Water
 ### Stats
-- Hp: 75
-- Attack: 75
-- Defense: 55
-- Special-attack: 105
-- Special-defense: 85
-- Speed: 30
+- Hp: 69
+- Attack: 69
+- Defense: 76
+- Special-attack: 69
+- Special-defense: 86
+- Speed: 91
