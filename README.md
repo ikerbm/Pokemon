@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Koraidon
-## ID: 1007
+## Shelmet
+## ID: 616
 ### Tipos
-- Fighting
-- Dragon
+- Bug
 ### Stats
-- Hp: 100
-- Attack: 135
-- Defense: 115
-- Special-attack: 85
-- Special-defense: 100
-- Speed: 135
+- Hp: 50
+- Attack: 40
+- Defense: 85
+- Special-attack: 40
+- Special-defense: 65
+- Speed: 25
