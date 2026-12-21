@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Shelmet
-## ID: 616
+## Goomy
+## ID: 704
 ### Tipos
-- Bug
+- Dragon
 ### Stats
-- Hp: 50
-- Attack: 40
-- Defense: 85
-- Special-attack: 40
-- Special-defense: 65
-- Speed: 25
+- Hp: 45
+- Attack: 50
+- Defense: 35
+- Special-attack: 55
+- Special-defense: 75
+- Speed: 40
