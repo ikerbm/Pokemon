@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Goomy
-## ID: 704
+## Enamorus-incarnate
+## ID: 905
 ### Tipos
-- Dragon
+- Fairy
+- Flying
 ### Stats
-- Hp: 45
-- Attack: 50
-- Defense: 35
-- Special-attack: 55
-- Special-defense: 75
-- Speed: 40
+- Hp: 74
+- Attack: 115
+- Defense: 70
+- Special-attack: 135
+- Special-defense: 80
+- Speed: 106
