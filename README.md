@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Enamorus-incarnate
-## ID: 905
+## Magearna
+## ID: 801
 ### Tipos
+- Steel
 - Fairy
-- Flying
 ### Stats
-- Hp: 74
-- Attack: 115
-- Defense: 70
-- Special-attack: 135
-- Special-defense: 80
-- Speed: 106
+- Hp: 80
+- Attack: 95
+- Defense: 115
+- Special-attack: 130
+- Special-defense: 115
+- Speed: 65
