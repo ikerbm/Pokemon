@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Tyranitar
-## ID: 248
+## Litwick
+## ID: 607
 ### Tipos
-- Rock
-- Dark
+- Ghost
+- Fire
 ### Stats
-- Hp: 100
-- Attack: 134
-- Defense: 110
-- Special-attack: 95
-- Special-defense: 100
-- Speed: 61
+- Hp: 50
+- Attack: 30
+- Defense: 55
+- Special-attack: 65
+- Special-defense: 55
+- Speed: 20
