@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Magearna
-## ID: 801
+## Sewaddle
+## ID: 540
 ### Tipos
-- Steel
-- Fairy
+- Bug
+- Grass
 ### Stats
-- Hp: 80
-- Attack: 95
-- Defense: 115
-- Special-attack: 130
-- Special-defense: 115
-- Speed: 65
+- Hp: 45
+- Attack: 53
+- Defense: 70
+- Special-attack: 40
+- Special-defense: 60
+- Speed: 42
