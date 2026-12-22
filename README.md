@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Litwick
-## ID: 607
+## Cherubi
+## ID: 420
 ### Tipos
-- Ghost
-- Fire
+- Grass
 ### Stats
-- Hp: 50
-- Attack: 30
-- Defense: 55
-- Special-attack: 65
-- Special-defense: 55
-- Speed: 20
+- Hp: 45
+- Attack: 35
+- Defense: 45
+- Special-attack: 62
+- Special-defense: 53
+- Speed: 35
