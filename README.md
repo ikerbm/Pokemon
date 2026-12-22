@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Sewaddle
-## ID: 540
+## Tyranitar
+## ID: 248
 ### Tipos
-- Bug
-- Grass
+- Rock
+- Dark
 ### Stats
-- Hp: 45
-- Attack: 53
-- Defense: 70
-- Special-attack: 40
-- Special-defense: 60
-- Speed: 42
+- Hp: 100
+- Attack: 134
+- Defense: 110
+- Special-attack: 95
+- Special-defense: 100
+- Speed: 61
