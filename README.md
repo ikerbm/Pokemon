@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Lechonk
-## ID: 915
+## Cascoon
+## ID: 268
 ### Tipos
-- Normal
+- Bug
 ### Stats
-- Hp: 54
-- Attack: 45
-- Defense: 40
-- Special-attack: 35
-- Special-defense: 45
-- Speed: 35
+- Hp: 50
+- Attack: 35
+- Defense: 55
+- Special-attack: 25
+- Special-defense: 25
+- Speed: 15
