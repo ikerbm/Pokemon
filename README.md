@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Pansear
-## ID: 513
+## Scream-tail
+## ID: 985
 ### Tipos
-- Fire
+- Fairy
+- Psychic
 ### Stats
-- Hp: 50
-- Attack: 53
-- Defense: 48
-- Special-attack: 53
-- Special-defense: 48
-- Speed: 64
+- Hp: 115
+- Attack: 65
+- Defense: 99
+- Special-attack: 65
+- Special-defense: 115
+- Speed: 111
