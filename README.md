@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Cherubi
-## ID: 420
+## Lechonk
+## ID: 915
 ### Tipos
-- Grass
+- Normal
 ### Stats
-- Hp: 45
-- Attack: 35
-- Defense: 45
-- Special-attack: 62
-- Special-defense: 53
+- Hp: 54
+- Attack: 45
+- Defense: 40
+- Special-attack: 35
+- Special-defense: 45
 - Speed: 35
