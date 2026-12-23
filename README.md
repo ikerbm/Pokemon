@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Cascoon
-## ID: 268
+## Pansear
+## ID: 513
 ### Tipos
-- Bug
+- Fire
 ### Stats
 - Hp: 50
-- Attack: 35
-- Defense: 55
-- Special-attack: 25
-- Special-defense: 25
-- Speed: 15
+- Attack: 53
+- Defense: 48
+- Special-attack: 53
+- Special-defense: 48
+- Speed: 64
