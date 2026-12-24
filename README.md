@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Scream-tail
-## ID: 985
+## Dewott
+## ID: 502
 ### Tipos
-- Fairy
-- Psychic
+- Water
 ### Stats
-- Hp: 115
-- Attack: 65
-- Defense: 99
-- Special-attack: 65
-- Special-defense: 115
-- Speed: 111
+- Hp: 75
+- Attack: 75
+- Defense: 60
+- Special-attack: 83
+- Special-defense: 60
+- Speed: 60
