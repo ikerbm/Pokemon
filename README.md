@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Dewott
-## ID: 502
+## Type-null
+## ID: 772
 ### Tipos
-- Water
+- Normal
 ### Stats
-- Hp: 75
-- Attack: 75
-- Defense: 60
-- Special-attack: 83
-- Special-defense: 60
-- Speed: 60
+- Hp: 95
+- Attack: 95
+- Defense: 95
+- Special-attack: 95
+- Special-defense: 95
+- Speed: 59
