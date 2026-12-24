@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Sinistcha
-## ID: 1013
+## Shellder
+## ID: 90
 ### Tipos
-- Grass
-- Ghost
+- Water
 ### Stats
-- Hp: 71
-- Attack: 60
-- Defense: 106
-- Special-attack: 121
-- Special-defense: 80
-- Speed: 70
+- Hp: 30
+- Attack: 65
+- Defense: 100
+- Special-attack: 45
+- Special-defense: 25
+- Speed: 40
