@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Seedot
-## ID: 273
+## Arctozolt
+## ID: 881
 ### Tipos
-- Grass
+- Electric
+- Ice
 ### Stats
-- Hp: 40
-- Attack: 40
-- Defense: 50
-- Special-attack: 30
-- Special-defense: 30
-- Speed: 30
+- Hp: 90
+- Attack: 100
+- Defense: 90
+- Special-attack: 90
+- Special-defense: 80
+- Speed: 55
