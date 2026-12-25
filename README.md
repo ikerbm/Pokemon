@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Abomasnow
-## ID: 460
+## Eldegoss
+## ID: 830
 ### Tipos
 - Grass
-- Ice
 ### Stats
-- Hp: 90
-- Attack: 92
-- Defense: 75
-- Special-attack: 92
-- Special-defense: 85
+- Hp: 60
+- Attack: 50
+- Defense: 90
+- Special-attack: 80
+- Special-defense: 120
 - Speed: 60
