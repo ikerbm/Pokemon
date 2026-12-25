@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Eldegoss
-## ID: 830
+## Spidops
+## ID: 918
 ### Tipos
-- Grass
+- Bug
 ### Stats
 - Hp: 60
-- Attack: 50
-- Defense: 90
-- Special-attack: 80
-- Special-defense: 120
-- Speed: 60
+- Attack: 79
+- Defense: 92
+- Special-attack: 52
+- Special-defense: 86
+- Speed: 35
