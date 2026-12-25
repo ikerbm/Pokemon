@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Shellder
-## ID: 90
+## Abomasnow
+## ID: 460
 ### Tipos
-- Water
+- Grass
+- Ice
 ### Stats
-- Hp: 30
-- Attack: 65
-- Defense: 100
-- Special-attack: 45
-- Special-defense: 25
-- Speed: 40
+- Hp: 90
+- Attack: 92
+- Defense: 75
+- Special-attack: 92
+- Special-defense: 85
+- Speed: 60
