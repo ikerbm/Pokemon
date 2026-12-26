@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Ferroseed
-## ID: 597
+## Octillery
+## ID: 224
 ### Tipos
-- Grass
-- Steel
+- Water
 ### Stats
-- Hp: 44
-- Attack: 50
-- Defense: 91
-- Special-attack: 24
-- Special-defense: 86
-- Speed: 10
+- Hp: 75
+- Attack: 105
+- Defense: 75
+- Special-attack: 105
+- Special-defense: 75
+- Speed: 45
