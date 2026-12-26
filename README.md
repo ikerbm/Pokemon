@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Arctozolt
-## ID: 881
+## Zekrom
+## ID: 644
 ### Tipos
+- Dragon
 - Electric
-- Ice
 ### Stats
-- Hp: 90
-- Attack: 100
-- Defense: 90
-- Special-attack: 90
-- Special-defense: 80
-- Speed: 55
+- Hp: 100
+- Attack: 150
+- Defense: 120
+- Special-attack: 120
+- Special-defense: 100
+- Speed: 90
