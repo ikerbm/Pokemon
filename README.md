@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Sandaconda
-## ID: 844
+## Ferroseed
+## ID: 597
 ### Tipos
-- Ground
+- Grass
+- Steel
 ### Stats
-- Hp: 72
-- Attack: 107
-- Defense: 125
-- Special-attack: 65
-- Special-defense: 70
-- Speed: 71
+- Hp: 44
+- Attack: 50
+- Defense: 91
+- Special-attack: 24
+- Special-defense: 86
+- Speed: 10
