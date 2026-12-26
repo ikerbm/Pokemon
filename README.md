@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Burmy
-## ID: 412
+## Sandaconda
+## ID: 844
 ### Tipos
-- Bug
+- Ground
 ### Stats
-- Hp: 40
-- Attack: 29
-- Defense: 45
-- Special-attack: 29
-- Special-defense: 45
-- Speed: 36
+- Hp: 72
+- Attack: 107
+- Defense: 125
+- Special-attack: 65
+- Special-defense: 70
+- Speed: 71
