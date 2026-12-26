@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Zekrom
-## ID: 644
+## Burmy
+## ID: 412
 ### Tipos
-- Dragon
-- Electric
+- Bug
 ### Stats
-- Hp: 100
-- Attack: 150
-- Defense: 120
-- Special-attack: 120
-- Special-defense: 100
-- Speed: 90
+- Hp: 40
+- Attack: 29
+- Defense: 45
+- Special-attack: 29
+- Special-defense: 45
+- Speed: 36
