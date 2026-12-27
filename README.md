@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Buneary
-## ID: 427
+## Tauros
+## ID: 128
 ### Tipos
 - Normal
 ### Stats
-- Hp: 55
-- Attack: 66
-- Defense: 44
-- Special-attack: 44
-- Special-defense: 56
-- Speed: 85
+- Hp: 75
+- Attack: 100
+- Defense: 95
+- Special-attack: 40
+- Special-defense: 70
+- Speed: 110
