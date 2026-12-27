@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Tauros
-## ID: 128
+## Roserade
+## ID: 407
 ### Tipos
-- Normal
+- Grass
+- Poison
 ### Stats
-- Hp: 75
-- Attack: 100
-- Defense: 95
-- Special-attack: 40
-- Special-defense: 70
-- Speed: 110
+- Hp: 60
+- Attack: 70
+- Defense: 65
+- Special-attack: 125
+- Special-defense: 105
+- Speed: 90
