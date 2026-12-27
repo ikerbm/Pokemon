@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Infernape
-## ID: 392
+## Buneary
+## ID: 427
 ### Tipos
-- Fire
-- Fighting
+- Normal
 ### Stats
-- Hp: 76
-- Attack: 104
-- Defense: 71
-- Special-attack: 104
-- Special-defense: 71
-- Speed: 108
+- Hp: 55
+- Attack: 66
+- Defense: 44
+- Special-attack: 44
+- Special-defense: 56
+- Speed: 85
