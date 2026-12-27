@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Octillery
-## ID: 224
+## Infernape
+## ID: 392
 ### Tipos
-- Water
+- Fire
+- Fighting
 ### Stats
-- Hp: 75
-- Attack: 105
-- Defense: 75
-- Special-attack: 105
-- Special-defense: 75
-- Speed: 45
+- Hp: 76
+- Attack: 104
+- Defense: 71
+- Special-attack: 104
+- Special-defense: 71
+- Speed: 108
