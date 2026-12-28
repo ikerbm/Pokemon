@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Roserade
-## ID: 407
+## Iron-boulder
+## ID: 1022
 ### Tipos
-- Grass
-- Poison
+- Rock
+- Psychic
 ### Stats
-- Hp: 60
-- Attack: 70
-- Defense: 65
-- Special-attack: 125
-- Special-defense: 105
-- Speed: 90
+- Hp: 90
+- Attack: 120
+- Defense: 80
+- Special-attack: 68
+- Special-defense: 108
+- Speed: 124
