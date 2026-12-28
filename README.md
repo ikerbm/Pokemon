@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Inkay
-## ID: 686
+## Munchlax
+## ID: 446
 ### Tipos
-- Dark
-- Psychic
+- Normal
 ### Stats
-- Hp: 53
-- Attack: 54
-- Defense: 53
-- Special-attack: 37
-- Special-defense: 46
-- Speed: 45
+- Hp: 135
+- Attack: 85
+- Defense: 40
+- Special-attack: 40
+- Special-defense: 85
+- Speed: 5
