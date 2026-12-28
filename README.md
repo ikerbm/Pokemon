@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Iron-boulder
-## ID: 1022
+## Inkay
+## ID: 686
 ### Tipos
-- Rock
+- Dark
 - Psychic
 ### Stats
-- Hp: 90
-- Attack: 120
-- Defense: 80
-- Special-attack: 68
-- Special-defense: 108
-- Speed: 124
+- Hp: 53
+- Attack: 54
+- Defense: 53
+- Special-attack: 37
+- Special-defense: 46
+- Speed: 45
