@@ -1,13 +1,13 @@
 # Pokémon del día
 
-## Turtwig
-## ID: 387
+## Nidorino
+## ID: 33
 ### Tipos
-- Grass
+- Poison
 ### Stats
-- Hp: 55
-- Attack: 68
-- Defense: 64
-- Special-attack: 45
+- Hp: 61
+- Attack: 72
+- Defense: 57
+- Special-attack: 55
 - Special-defense: 55
-- Speed: 31
+- Speed: 65
