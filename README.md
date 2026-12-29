@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Shiftry
-## ID: 275
+## Turtwig
+## ID: 387
 ### Tipos
 - Grass
-- Dark
 ### Stats
-- Hp: 90
-- Attack: 100
-- Defense: 60
-- Special-attack: 90
-- Special-defense: 60
-- Speed: 80
+- Hp: 55
+- Attack: 68
+- Defense: 64
+- Special-attack: 45
+- Special-defense: 55
+- Speed: 31
