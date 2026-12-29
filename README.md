@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Munchlax
-## ID: 446
+## Shiftry
+## ID: 275
 ### Tipos
-- Normal
+- Grass
+- Dark
 ### Stats
-- Hp: 135
-- Attack: 85
-- Defense: 40
-- Special-attack: 40
-- Special-defense: 85
-- Speed: 5
+- Hp: 90
+- Attack: 100
+- Defense: 60
+- Special-attack: 90
+- Special-defense: 60
+- Speed: 80
