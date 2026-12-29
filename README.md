@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Nidorino
-## ID: 33
+## Tyranitar
+## ID: 248
 ### Tipos
-- Poison
+- Rock
+- Dark
 ### Stats
-- Hp: 61
-- Attack: 72
-- Defense: 57
-- Special-attack: 55
-- Special-defense: 55
-- Speed: 65
+- Hp: 100
+- Attack: 134
+- Defense: 110
+- Special-attack: 95
+- Special-defense: 100
+- Speed: 61
