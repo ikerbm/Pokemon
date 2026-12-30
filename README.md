@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Stunfisk
-## ID: 618
+## Corviknight
+## ID: 823
 ### Tipos
-- Ground
-- Electric
+- Flying
+- Steel
 ### Stats
-- Hp: 109
-- Attack: 66
-- Defense: 84
-- Special-attack: 81
-- Special-defense: 99
-- Speed: 32
+- Hp: 98
+- Attack: 87
+- Defense: 105
+- Special-attack: 53
+- Special-defense: 85
+- Speed: 67
