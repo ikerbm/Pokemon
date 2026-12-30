@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Tyranitar
-## ID: 248
+## Toucannon
+## ID: 733
 ### Tipos
-- Rock
-- Dark
+- Normal
+- Flying
 ### Stats
-- Hp: 100
-- Attack: 134
-- Defense: 110
-- Special-attack: 95
-- Special-defense: 100
-- Speed: 61
+- Hp: 80
+- Attack: 120
+- Defense: 75
+- Special-attack: 75
+- Special-defense: 75
+- Speed: 60
