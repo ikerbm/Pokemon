@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Corviknight
-## ID: 823
+## Lillipup
+## ID: 506
 ### Tipos
-- Flying
-- Steel
+- Normal
 ### Stats
-- Hp: 98
-- Attack: 87
-- Defense: 105
-- Special-attack: 53
-- Special-defense: 85
-- Speed: 67
+- Hp: 45
+- Attack: 60
+- Defense: 45
+- Special-attack: 25
+- Special-defense: 45
+- Speed: 55
