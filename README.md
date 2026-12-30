@@ -1,14 +1,14 @@
 # Pokémon del día
 
-## Toucannon
-## ID: 733
+## Stunfisk
+## ID: 618
 ### Tipos
-- Normal
-- Flying
+- Ground
+- Electric
 ### Stats
-- Hp: 80
-- Attack: 120
-- Defense: 75
-- Special-attack: 75
-- Special-defense: 75
-- Speed: 60
+- Hp: 109
+- Attack: 66
+- Defense: 84
+- Special-attack: 81
+- Special-defense: 99
+- Speed: 32
