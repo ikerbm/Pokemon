@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Quaquaval
-## ID: 914
+## Shellos
+## ID: 422
 ### Tipos
 - Water
-- Fighting
 ### Stats
-- Hp: 85
-- Attack: 120
-- Defense: 80
-- Special-attack: 85
-- Special-defense: 75
-- Speed: 85
+- Hp: 76
+- Attack: 48
+- Defense: 48
+- Special-attack: 57
+- Special-defense: 62
+- Speed: 34
