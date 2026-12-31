@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Cetoddle
-## ID: 974
+## Guzzlord
+## ID: 799
 ### Tipos
-- Ice
+- Dark
+- Dragon
 ### Stats
-- Hp: 108
-- Attack: 68
-- Defense: 45
-- Special-attack: 30
-- Special-defense: 40
+- Hp: 223
+- Attack: 101
+- Defense: 53
+- Special-attack: 97
+- Special-defense: 53
 - Speed: 43
