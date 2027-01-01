@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Sableye
-## ID: 302
+## Timburr
+## ID: 532
 ### Tipos
-- Dark
-- Ghost
+- Fighting
 ### Stats
-- Hp: 50
-- Attack: 75
-- Defense: 75
-- Special-attack: 65
-- Special-defense: 65
-- Speed: 50
+- Hp: 75
+- Attack: 80
+- Defense: 55
+- Special-attack: 25
+- Special-defense: 35
+- Speed: 35
