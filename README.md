@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Guzzlord
-## ID: 799
+## Zacian
+## ID: 888
 ### Tipos
-- Dark
-- Dragon
+- Fairy
 ### Stats
-- Hp: 223
-- Attack: 101
-- Defense: 53
-- Special-attack: 97
-- Special-defense: 53
-- Speed: 43
+- Hp: 92
+- Attack: 120
+- Defense: 115
+- Special-attack: 80
+- Special-defense: 115
+- Speed: 138
