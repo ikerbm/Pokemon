@@ -1,13 +1,14 @@
 # Pokémon del día
 
-## Timburr
-## ID: 532
+## Ferrothorn
+## ID: 598
 ### Tipos
-- Fighting
+- Grass
+- Steel
 ### Stats
-- Hp: 75
-- Attack: 80
-- Defense: 55
-- Special-attack: 25
-- Special-defense: 35
-- Speed: 35
+- Hp: 74
+- Attack: 94
+- Defense: 131
+- Special-attack: 54
+- Special-defense: 116
+- Speed: 20
