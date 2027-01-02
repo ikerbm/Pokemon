@@ -1,14 +1,13 @@
 # Pokémon del día
 
-## Ferrothorn
-## ID: 598
+## Milotic
+## ID: 350
 ### Tipos
-- Grass
-- Steel
+- Water
 ### Stats
-- Hp: 74
-- Attack: 94
-- Defense: 131
-- Special-attack: 54
-- Special-defense: 116
-- Speed: 20
+- Hp: 95
+- Attack: 60
+- Defense: 79
+- Special-attack: 100
+- Special-defense: 125
+- Speed: 81
